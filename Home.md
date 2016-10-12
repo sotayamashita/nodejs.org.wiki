@@ -7,10 +7,10 @@ $ git fetch upstream
 $ git merge upstream/master
 ```
 
-## CI
+## 継続的インテグレーション
 
-[check-links](https://github.com/sotayamashita/nodejs.org/tree/check-links) 上で定期的に Travis を使ってリンク先が壊れていないかを確認しています。
+[check-links](https://github.com/sotayamashita/nodejs.org/tree/check-links) 上で定期的に Travis を使ってリンク先が壊れていないかを確認しています。もし何かリンクが切れているものがあれば LINE で通知。
 
-## Translation Note
+## 翻訳メモ
 
 * issue - 不具合
