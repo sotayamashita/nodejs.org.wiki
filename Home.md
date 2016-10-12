@@ -9,7 +9,7 @@ $ git merge upstream/master
 
 ## 継続的インテグレーション
 
-[check-links](https://github.com/sotayamashita/nodejs.org/tree/check-links) 上で定期的に Travis を使ってリンク先が壊れていないかを確認しています。もし何かリンクが切れているものがあれば LINE で通知。
+[check-links](https://github.com/sotayamashita/nodejs.org/tree/check-links) 上で定期的に Travis を使ってリンク先が壊れていないかを確認しています。もし何かリンクが切れているものがあれば LINE に通知。
 
 ## 翻訳メモ
 
