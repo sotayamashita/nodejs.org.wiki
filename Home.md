@@ -1,3 +1,9 @@
+# CI
+
+## Check Japanese words with textlint
+
+TODO
+
 # 翻訳メモ
 
 ## PR 雛形
