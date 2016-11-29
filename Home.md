@@ -2,9 +2,11 @@
 
 ## PR 雛形
 
+- ラベル `i18n` 追加
+
 ```
 It is a PR for translation. I translated `xx` into Japanese.
-cc:/ 
+cc:/ @nodejs/nodejs-ja
 
 ## Translation Note for Japanese :jp:
 例）〜 という言葉は ~ と統一しましたなど。
