@@ -1,16 +1,19 @@
-## 定期的に実行
+# 翻訳
 
-Fork したレポジトリを本家に追従：
+## PR 雛形
 
-```bash
-$ git fetch upstream
-$ git merge upstream/master
+```
+It is a PR for translation. I translated `xx` into Japanese.
+cc:/ 
+
+## Translation Note for Japanese :jp:
+
+
+Thanks in advance :bow:
 ```
 
-## 継続的インテグレーション
-
-[check-links](https://github.com/sotayamashita/nodejs.org/tree/check-links) 上で定期的に Travis を使ってリンク先が壊れていないかを確認しています。もし何かリンクが切れているものがあれば LINE に通知。うまくできたら issue を立てて提案する予定です。
-
-## 翻訳メモ
-
-* issue - 不具合
+## チェックリスト
+- [ ] 原文と同じ場所にリンクがあるかどうか
+- [ ] リンクは正しく動作するか
+- [ ] 日本語と英語の間に半角スペースはあるか
+- [ ] タイプミスはないか 
