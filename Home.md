@@ -23,5 +23,6 @@ cc:/ @nodejs/nodejs-ja
 - [ ] 日本語と英語の間に半角スペースはあるか
 - [ ] タイプミスはないか 
 
-Thanks in advance :bow:
+Please review it :bow:
+Thanks in advance :smile:
 ```
