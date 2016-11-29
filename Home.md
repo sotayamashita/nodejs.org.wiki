@@ -7,6 +7,7 @@ It is a PR for translation. I translated `xx` into Japanese.
 cc:/ 
 
 ## Translation Note for Japanese :jp:
+例）〜 という言葉は ~ と統一しましたなど。
 
 ### チェックリスト
 - [ ] 原文と同じ場所にリンクがあるかどうか
