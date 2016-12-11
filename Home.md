@@ -8,6 +8,9 @@ TODO
 
 TODO
 
+## コミット
+- https://github.com/nodejs/nodejs.org/blob/master/TRANSLATION.md
+
 ## PR 雛形
 
 - ラベル `i18n` 追加
